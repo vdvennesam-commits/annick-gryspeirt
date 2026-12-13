@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://annickgryspeirt.be/sitemap.xml
