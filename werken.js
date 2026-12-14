@@ -74,7 +74,7 @@ const WORKS = [
     desc: "Een figuur onder water kijkt omhoog naar het licht. Turkoois, grijs en wit in losse, gelaagde toetsen.",
     alt: "Turkooizen schilderij van een figuur onder water die omhoog kijkt",
     full: "images/look-up.webp",
-    thumb: "images/look-up-s.webp", tw: 600, th: 720,
+    thumb: "images/look-up-s.webp", tw: 595, th: 720,
     inGallery: true
   },
   {
@@ -172,7 +172,7 @@ const WORKS = [
     desc: "",
     alt: "Schilderij van een zonnig interieur met een ligstoel en een gestreept tapijt",
     full: "images/zomerinterieur.webp",
-    thumb: "images/zomerinterieur-s.webp", tw: 720, th: 709,
+    thumb: "images/zomerinterieur-s.webp", tw: 720, th: 710,
     inGallery: true
   },
   {
@@ -186,7 +186,7 @@ const WORKS = [
     desc: "Rood en blauw, de twee kleuren die in Annicks werk steeds terugkomen, in één expressief portret.",
     alt: "Expressief portret van een jonge vrouw in rood en oranje met blauwe accenten",
     full: "images/rood-en-blauw.webp",
-    thumb: "images/rood-en-blauw-s.webp", tw: 658, th: 720,
+    thumb: "images/rood-en-blauw-s.webp", tw: 651, th: 720,
     inGallery: true
   },
   {
@@ -256,7 +256,7 @@ const WORKS = [
     desc: "",
     alt: "Schilderij van een jongen die een blauwe en een rode koffer meetrekt",
     full: "images/vertrek.webp",
-    thumb: "images/vertrek-s.webp", tw: 720, th: 564,
+    thumb: "images/vertrek-s.webp", tw: 720, th: 563,
     inGallery: true
   },
   {
@@ -270,7 +270,7 @@ const WORKS = [
     desc: "",
     alt: "Schilderij van bovenaf van een kind met een rode en een blauwe koffer",
     full: "images/onderweg.webp",
-    thumb: "images/onderweg-s.webp", tw: 720, th: 479,
+    thumb: "images/onderweg-s.webp", tw: 720, th: 478,
     inGallery: true
   },
   {
@@ -298,7 +298,7 @@ const WORKS = [
     desc: "",
     alt: "Portret in zwart en grijs van een lachende jongen",
     full: "images/lach-1.webp",
-    thumb: "images/lach-1-s.webp", tw: 693, th: 720,
+    thumb: "images/lach-1-s.webp", tw: 691, th: 720,
     inGallery: true
   },
   {
@@ -326,7 +326,7 @@ const WORKS = [
     desc: "",
     alt: "Portret in zwart en grijs van een lachende jongen",
     full: "images/lach-3.webp",
-    thumb: "images/lach-3-s.webp", tw: 681, th: 720,
+    thumb: "images/lach-3-s.webp", tw: 677, th: 720,
     inGallery: true
   },
   {
@@ -382,7 +382,7 @@ const WORKS = [
     desc: "Een herinnering aan een galabal, geschilderd naar foto.",
     alt: "Portret van een lachend koppel in galakledij in een cabrio",
     full: "images/galabal.webp",
-    thumb: "images/galabal-s.webp", tw: 590, th: 720,
+    thumb: "images/galabal-s.webp", tw: 589, th: 720,
     inGallery: false
   },
   {
@@ -424,7 +424,7 @@ const WORKS = [
     desc: "Deel van een drieluik: drie broers, elk met een dier.",
     alt: "Portret van een jonge man met een klein dier in zijn handen, in grijs en beige",
     full: "images/drieluik-3.webp",
-    thumb: "images/drieluik-3-s.webp", tw: 478, th: 720,
+    thumb: "images/drieluik-3-s.webp", tw: 477, th: 720,
     inGallery: false
   },
   {
@@ -480,7 +480,7 @@ const WORKS = [
     desc: "Portret in opdracht.",
     alt: "Portret van een blonde jongen tegen een rode achtergrond",
     full: "images/portret-rood-1.webp",
-    thumb: "images/portret-rood-1-s.webp", tw: 720, th: 720,
+    thumb: "images/portret-rood-1-s.webp", tw: 717, th: 720,
     inGallery: false
   },
   {
@@ -494,7 +494,7 @@ const WORKS = [
     desc: "Portret in opdracht.",
     alt: "Portret van een blonde jongen met bril tegen een rode achtergrond",
     full: "images/portret-rood-2.webp",
-    thumb: "images/portret-rood-2-s.webp", tw: 720, th: 720,
+    thumb: "images/portret-rood-2-s.webp", tw: 720, th: 717,
     inGallery: false
   },
   {
@@ -508,7 +508,7 @@ const WORKS = [
     desc: "Dierportret in opdracht.",
     alt: "Portret van een zwart-wit chihuahua",
     full: "images/trouwe-vriend.webp",
-    thumb: "images/trouwe-vriend-s.webp", tw: 720, th: 720,
+    thumb: "images/trouwe-vriend-s.webp", tw: 716, th: 720,
     inGallery: false
   },
   {
@@ -522,7 +522,7 @@ const WORKS = [
     desc: "Dierportret in opdracht.",
     alt: "Portret van een zwarte hond met de tong uit de bek",
     full: "images/blije-hond.webp",
-    thumb: "images/blije-hond-s.webp", tw: 720, th: 712,
+    thumb: "images/blije-hond-s.webp", tw: 720, th: 717,
     inGallery: false
   },
   {
@@ -536,7 +536,7 @@ const WORKS = [
     desc: "Dierportret in opdracht.",
     alt: "Portret van een naakte sphynxkat op een okerkleurige achtergrond met handgeschreven tekst",
     full: "images/sphynx.webp",
-    thumb: "images/sphynx-s.webp", tw: 720, th: 712,
+    thumb: "images/sphynx-s.webp", tw: 720, th: 716,
     inGallery: false
   },
   {
